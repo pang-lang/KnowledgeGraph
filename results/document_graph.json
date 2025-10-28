@@ -1,0 +1,167 @@
+{
+  "nodes": [
+    {
+      "id": "Sarah Chen",
+      "type": "PERSON",
+      "confidence": 1.0,
+      "personality_traits": {
+        "openness": 0.0,
+        "conscientiousness": 0.0,
+        "extraversion": 0.0,
+        "agreeableness": 0.0,
+        "neuroticism": 0.0
+      },
+      "text": "Sarah Chen"
+    },
+    {
+      "id": "NexaVision",
+      "type": "ORG",
+      "confidence": 1.0,
+      "personality_traits": {},
+      "text": "NexaVision"
+    },
+    {
+      "id": "San Francisco",
+      "type": "GPE",
+      "confidence": 1.0,
+      "personality_traits": {},
+      "text": "San Francisco"
+    },
+    {
+      "id": "Marcus Williams",
+      "type": "PERSON",
+      "confidence": 1.0,
+      "personality_traits": {
+        "openness": 0.0,
+        "conscientiousness": 0.0,
+        "extraversion": 0.0,
+        "agreeableness": 0.0,
+        "neuroticism": 0.0
+      },
+      "text": "Marcus Williams"
+    },
+    {
+      "id": "COO",
+      "type": "ORG",
+      "confidence": 1.0,
+      "personality_traits": {},
+      "text": "COO"
+    },
+    {
+      "id": "Sarah",
+      "type": "PERSON",
+      "confidence": 1.0,
+      "personality_traits": {
+        "openness": 0.0,
+        "conscientiousness": 0.1111111111111111,
+        "extraversion": 0.0,
+        "agreeableness": 0.0,
+        "neuroticism": 0.0
+      },
+      "text": "Sarah"
+    },
+    {
+      "id": "Marcus",
+      "type": "GPE",
+      "confidence": 1.0,
+      "personality_traits": {},
+      "text": "Marcus"
+    },
+    {
+      "id": "Elena Rodriguez",
+      "type": "PERSON",
+      "confidence": 1.0,
+      "personality_traits": {
+        "openness": 0.0,
+        "conscientiousness": 0.0,
+        "extraversion": 0.0,
+        "agreeableness": 0.0,
+        "neuroticism": 0.0
+      },
+      "text": "Elena Rodriguez"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Sarah Chen",
+      "target": "NexaVision",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Dr. Sarah Chen is the CEO of NexaVision, a tech startup based in San Francisco."
+    },
+    {
+      "source": "Sarah Chen",
+      "target": "San Francisco",
+      "predicate": "base",
+      "confidence": 0.6,
+      "context": "Dr. Sarah Chen is the CEO of NexaVision, a tech startup based in San Francisco."
+    },
+    {
+      "source": "Sarah Chen",
+      "target": "Sarah",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Dr. Sarah Chen is the CEO of NexaVision, a tech startup based in San Francisco."
+    },
+    {
+      "source": "NexaVision",
+      "target": "San Francisco",
+      "predicate": "located_in",
+      "confidence": 0.6,
+      "context": "Dr. Sarah Chen is the CEO of NexaVision, a tech startup based in San Francisco."
+    },
+    {
+      "source": "NexaVision",
+      "target": "Sarah",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Dr. Sarah Chen is the CEO of NexaVision, a tech startup based in San Francisco."
+    },
+    {
+      "source": "San Francisco",
+      "target": "Sarah",
+      "predicate": "base",
+      "confidence": 0.6,
+      "context": "Dr. Sarah Chen is the CEO of NexaVision, a tech startup based in San Francisco."
+    },
+    {
+      "source": "Marcus Williams",
+      "target": "COO",
+      "predicate": "serve",
+      "confidence": 0.6,
+      "context": "She founded the company with Marcus Williams, who serves as COO."
+    },
+    {
+      "source": "Marcus Williams",
+      "target": "Marcus",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She founded the company with Marcus Williams, who serves as COO."
+    },
+    {
+      "source": "COO",
+      "target": "Marcus",
+      "predicate": "serve",
+      "confidence": 0.6,
+      "context": "She founded the company with Marcus Williams, who serves as COO."
+    }
+  ],
+  "statistics": {
+    "num_nodes": 8,
+    "num_edges": 9,
+    "entity_types": {
+      "PERSON": 4,
+      "ORG": 2,
+      "GPE": 2
+    },
+    "relation_types": {
+      "related_to": 4,
+      "base": 2,
+      "located_in": 1,
+      "serve": 2
+    },
+    "personality_traits": {
+      "conscientiousness": 1
+    }
+  }
+}

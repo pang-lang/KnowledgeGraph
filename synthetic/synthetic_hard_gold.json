@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    { "id": "A. R. Johnson", "type": "PERSON", "personality_traits": {"conscientiousness": 0.6, "extraversion": 0.3} },
+    { "id": "P. Patel", "type": "PERSON", "personality_traits": {"agreeableness": 0.5} },
+    { "id": "HelioWorks", "type": "ORG", "personality_traits": {} },
+    { "id": "New York", "type": "GPE", "personality_traits": {} },
+    { "id": "Boston", "type": "GPE", "personality_traits": {} },
+    { "id": "Seattle", "type": "GPE", "personality_traits": {} },
+    { "id": "Signal Paths", "type": "WORK_OF_ART", "personality_traits": {} },
+    { "id": "Summit", "type": "EVENT", "personality_traits": {} }
+  ],
+  "edges": [
+    { "source": "A. R. Johnson", "target": "HelioWorks", "predicate": "works_at" },
+    { "source": "A. R. Johnson", "target": "New York", "predicate": "located_in" },
+    { "source": "HelioWorks", "target": "Boston", "predicate": "located_in" },
+    { "source": "HelioWorks", "target": "Seattle", "predicate": "located_in" },
+    { "source": "A. R. Johnson", "target": "Signal Paths", "predicate": "authored" },
+    { "source": "A. R. Johnson", "target": "P. Patel", "predicate": "collaborate" }
+  ],
+  "statistics": {}
+}
+

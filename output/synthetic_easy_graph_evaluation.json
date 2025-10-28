@@ -1,0 +1,131 @@
+{
+  "entities": {
+    "exact": {
+      "precision": 0.6666666666666666,
+      "recall": 0.8,
+      "f1": 0.7272727272727272,
+      "tp": 4,
+      "fp": 2,
+      "fn": 1
+    },
+    "type::ORG": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "type::PRODUCT": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0
+    },
+    "type::PERSON": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "tp": 2,
+      "fp": 1,
+      "fn": 0
+    },
+    "type::GPE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "relations": {
+    "exact": {
+      "precision": 0.07142857142857142,
+      "recall": 0.25,
+      "f1": 0.11111111111111112,
+      "tp": 1,
+      "fp": 13,
+      "fn": 3
+    },
+    "predicate::works_at": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    "predicate::located_in": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    "predicate::part_of": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0
+    },
+    "predicate::headquarter": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 3,
+      "fn": 0
+    },
+    "predicate::related_to": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "tp": 0,
+      "fp": 9,
+      "fn": 0
+    }
+  },
+  "personality": {
+    "agreeableness": {
+      "paired": 0,
+      "mae": null,
+      "rmse": null,
+      "pearson_r": null,
+      "bucket_accuracy": null
+    },
+    "conscientiousness": {
+      "paired": 1,
+      "mae": 0.5888888888888888,
+      "rmse": 0.5888888888888888,
+      "pearson_r": 0.0,
+      "bucket_accuracy": 0.0
+    },
+    "extraversion": {
+      "paired": 1,
+      "mae": 0.49999999999999994,
+      "rmse": 0.49999999999999994,
+      "pearson_r": 0.0,
+      "bucket_accuracy": 0.0
+    },
+    "neuroticism": {
+      "paired": 0,
+      "mae": null,
+      "rmse": null,
+      "pearson_r": null,
+      "bucket_accuracy": null
+    },
+    "openness": {
+      "paired": 1,
+      "mae": 0.5888888888888888,
+      "rmse": 0.5888888888888888,
+      "pearson_r": 0.0,
+      "bucket_accuracy": 0.0
+    }
+  }
+}

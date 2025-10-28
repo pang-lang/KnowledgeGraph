@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    { "id": "Alice Chen", "type": "PERSON", "personality_traits": {"openness": 0.7, "extraversion": 0.7} },
+    { "id": "Bob Lee", "type": "PERSON", "personality_traits": {"conscientiousness": 0.7} },
+    { "id": "NovaLabs", "type": "ORG", "personality_traits": {} },
+    { "id": "Austin", "type": "GPE", "personality_traits": {} },
+    { "id": "Texas", "type": "GPE", "personality_traits": {} }
+  ],
+  "edges": [
+    { "source": "Alice Chen", "target": "NovaLabs", "predicate": "works_at" },
+    { "source": "Bob Lee", "target": "NovaLabs", "predicate": "works_at" },
+    { "source": "NovaLabs", "target": "Austin", "predicate": "located_in" },
+    { "source": "Austin", "target": "Texas", "predicate": "part_of" }
+  ],
+  "statistics": {}
+}
+

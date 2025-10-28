@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    { "id": "Emily Watson", "type": "PERSON", "personality_traits": {"openness": 0.6, "conscientiousness": 0.7} },
+    { "id": "Michael Chen", "type": "PERSON", "personality_traits": {"conscientiousness": 0.6} },
+    { "id": "QuantumX", "type": "ORG", "personality_traits": {} },
+    { "id": "Palo Alto", "type": "GPE", "personality_traits": {} },
+    { "id": "Neural Horizons", "type": "WORK_OF_ART", "personality_traits": {} }
+  ],
+  "edges": [
+    { "source": "Emily Watson", "target": "QuantumX", "predicate": "works_at" },
+    { "source": "QuantumX", "target": "Palo Alto", "predicate": "located_in" },
+    { "source": "Emily Watson", "target": "Michael Chen", "predicate": "collaborate" },
+    { "source": "Emily Watson", "target": "Neural Horizons", "predicate": "authored" }
+  ],
+  "statistics": {}
+}
+

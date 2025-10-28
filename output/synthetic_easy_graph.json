@@ -1,0 +1,513 @@
+{
+  "nodes": [
+    {
+      "id": "Alice Chen",
+      "type": "PERSON",
+      "confidence": 1.0,
+      "personality_traits": {
+        "openness": 0.1111111111111111,
+        "conscientiousness": 0.0,
+        "extraversion": 0.2,
+        "agreeableness": 0.2,
+        "neuroticism": 0.0
+      },
+      "text": "Alice Chen"
+    },
+    {
+      "id": "NovaLabs",
+      "type": "PRODUCT",
+      "confidence": 1.0,
+      "personality_traits": {},
+      "text": "NovaLabs"
+    },
+    {
+      "id": "Austin",
+      "type": "GPE",
+      "confidence": 1.0,
+      "personality_traits": {},
+      "text": "Austin"
+    },
+    {
+      "id": "Alice",
+      "type": "PERSON",
+      "confidence": 1.0,
+      "personality_traits": {
+        "openness": 0.1111111111111111,
+        "conscientiousness": 0.0,
+        "extraversion": 0.4222222222222222,
+        "agreeableness": 0.2,
+        "neuroticism": 0.0
+      },
+      "text": "Alice"
+    },
+    {
+      "id": "Bob Lee",
+      "type": "PERSON",
+      "confidence": 1.0,
+      "personality_traits": {
+        "openness": 0.0,
+        "conscientiousness": 0.1111111111111111,
+        "extraversion": 0.0,
+        "agreeableness": 0.0,
+        "neuroticism": 0.0
+      },
+      "text": "Bob Lee"
+    },
+    {
+      "id": "Texas",
+      "type": "GPE",
+      "confidence": 1.0,
+      "personality_traits": {},
+      "text": "Texas"
+    }
+  ],
+  "edges": [
+    {
+      "source": "Alice Chen",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "Alice Chen",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "Alice Chen",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "Alice Chen",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "Alice Chen",
+      "target": "Alice",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Austin",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Alice",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Alice",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Bob Lee",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Bob Lee",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Texas",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Texas",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Texas",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "NovaLabs",
+      "target": "Texas",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "Austin",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "Austin",
+      "target": "NovaLabs",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "Austin",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "Austin",
+      "target": "NovaLabs",
+      "predicate": "headquarter",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "Austin",
+      "target": "Austin",
+      "predicate": "part_of",
+      "confidence": 0.6,
+      "context": "She works at NovaLabs in Austin."
+    },
+    {
+      "source": "Austin",
+      "target": "Austin",
+      "predicate": "part_of",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "Austin",
+      "target": "Texas",
+      "predicate": "part_of",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "Austin",
+      "target": "Texas",
+      "predicate": "part_of",
+      "confidence": 0.6,
+      "context": "NovaLabs is headquartered in Austin, Texas."
+    },
+    {
+      "source": "Alice",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "Alice",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Alice Chen is a creative product manager at NovaLabs."
+    },
+    {
+      "source": "Bob Lee",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    },
+    {
+      "source": "Bob Lee",
+      "target": "NovaLabs",
+      "predicate": "related_to",
+      "confidence": 0.6,
+      "context": "Bob Lee is an organized engineer at NovaLabs."
+    }
+  ],
+  "statistics": {
+    "num_nodes": 6,
+    "num_edges": 61,
+    "entity_types": {
+      "PERSON": 3,
+      "PRODUCT": 1,
+      "GPE": 2
+    },
+    "relation_types": {
+      "related_to": 45,
+      "headquarter": 12,
+      "part_of": 4
+    },
+    "personality_traits": {
+      "openness": 2,
+      "extraversion": 2,
+      "agreeableness": 2,
+      "conscientiousness": 1
+    }
+  }
+}
