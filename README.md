@@ -5,8 +5,7 @@ This project provides a comprehensive Python solution for extracting knowledge g
 ## Pipeline Overview
 
 ```
-Text Document → spaCy NLP (NER + Dependencies) → Entity Extraction → 
-Relation Extraction → Personality Trait Extraction → NetworkX Graph Construction → 
+Text Document → spaCy NLP (NER + Dependencies) → Entity Extraction → Relation Extraction → Personality Trait Extraction → NetworkX Graph Construction → 
 Visualization (Pyvis/Plotly)
 ```
 
@@ -18,6 +17,25 @@ Visualization (Pyvis/Plotly)
 - **Graph Construction**: Builds NetworkX graphs with entities and relationships
 - **Visualization**: Creates interactive (Pyvis) and static (Plotly) visualizations
 - **Export Capabilities**: Exports graphs to JSON format for further analysis
+
+## Dataset
+
+This project uses **synthetic datasets** generated to simulate different difficulty levels for entity–relation–personality extraction.
+
+| Dataset | Description | Example Files |
+|----------|--------------|----------------|
+| **synthetic_easy** | Simple, short text with clear entities and direct relationships | `synthetic_easy.txt`, `synthetic_easy_gold.json` |
+| **synthetic_medium** | Longer sentences and moderately complex relations | `synthetic_medium.txt`, `synthetic_medium_gold.json` |
+| **synthetic_hard** | Complex sentence structures and ambiguous references | `synthetic_hard.txt`, `synthetic_hard_gold.json` |
+
+Each dataset contains:
+- A **text file** (`.txt`) — the input document for graph extraction  
+- A **gold graph file** (`.json`) — the ground truth for evaluation  
+
+These datasets are algorithmically generated to validate the pipeline’s functionality in a controlled and reproducible manner.
+
+
+You can also replace the text inside `document.txt` with any of the sample texts provided in `sample_texts.py` to quickly test the system.
 
 ## Installation
 
@@ -33,23 +51,6 @@ python -m spacy download en_core_web_sm
 
 ## Usage
 
-### Basic Usage
-
-```python
-from knowledge_graph_extractor import KnowledgeGraphExtractor
-
-# Initialize extractor
-extractor = KnowledgeGraphExtractor()
-
-# Process text document
-text = "Your text document here..."
-graph = extractor.process_document(text)
-
-# Generate visualizations
-extractor.visualize_with_pyvis("graph.html")
-extractor.visualize_with_plotly("graph_plotly.html")
-extractor.export_to_json("graph.json")
-```
 ### Using the synthetic dataset
 ```bash
 # Generate prediction for the easy synthetic document
